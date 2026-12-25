@@ -4,6 +4,10 @@
 
 # file-watcher
 
+<p align="center">
+  <img src="docs/cover.png" alt="file-watcher cover" width="800" />
+</p>
+
 **A lightweight Go file watchdog that monitors target files for changes and runs custom shell commands automatically.**
 
 [![Release](https://img.shields.io/github/v/release/wangchaozhi/file-watcher?color=007aff&label=Release)](https://github.com/wangchaozhi/file-watcher/releases)
