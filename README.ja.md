@@ -4,6 +4,10 @@
 
 # file-watcher
 
+<p align="center">
+  <img src="docs/cover.png" alt="file-watcher cover" width="800" />
+</p>
+
 **ファイルの変更を監視し、書き込み完了を確認してからカスタムコマンドを自動実行する軽量 Go ファイルウォッチャー。**
 
 [![Release](https://img.shields.io/github/v/release/wangchaozhi/file-watcher?color=007aff&label=Release)](https://github.com/wangchaozhi/file-watcher/releases)
