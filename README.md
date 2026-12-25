@@ -4,6 +4,10 @@
 
 # file-watcher
 
+<p align="center">
+  <img src="docs/cover.png" alt="file-watcher cover" width="800" />
+</p>
+
 **轻量级 Go 文件看门狗 — 监听目标文件变化，等待写入稳定后自动执行自定义命令。**
 
 [![Release](https://img.shields.io/github/v/release/wangchaozhi/file-watcher?color=007aff&label=Release)](https://github.com/wangchaozhi/file-watcher/releases)
